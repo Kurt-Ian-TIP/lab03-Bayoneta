@@ -42,10 +42,32 @@ class DentalAppointment:
     def __str__(self):
         return f"Appointment for {self.customer} on {self.date} at {self.time} for {self.appointment_type}."
 
-appointment1 = DentalAppointment("John Doe", "10:30 AM", "2023-09-15", "preventive")
-appointment2 = DentalAppointment("Jane Smith", "12:30 PM", "2023-09-15", "cosmetic")
+appointment1 = DentalAppointment("John Doe", "10:30 AM", "2026-09-15", "preventive")
+appointment2 = DentalAppointment("Jane Smith", "12:30 PM", "2026-09-15", "cosmetic")
+
+appntdict1 = {
+    "customer": "Kurt Ian",
+    "time": "11:00 AM",
+    "date": "2026-11-15",
+    "appointment_type": "restorative"
+}
+
+appntdict2 = {
+    "customer": "Emily Rose",
+    "time": "12:30 PM",
+    "date": "2026-09-15",
+    "appointment_type": "cosmetic"
+}
 
 print(appointment1)
-print(appointment1.appntchk())
+print(f"{appointment1.appntchk()}\n")
 print(appointment2)
-print(appointment2.appntchk())
+print(f"{appointment2.appntchk()}\n")
+
+print("Appointment 1 Dictionary:")
+for key, value in appntdict1.items():
+    print(f"  {key}: {value}")
+
+print("Appointment 2 Dictionary:")
+for key, value in appntdict2.items():
+    print(f"  {key}: {value}")
